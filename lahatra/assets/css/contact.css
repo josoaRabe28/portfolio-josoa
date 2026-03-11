@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+   padding: 0;
+    transition: 1s;
+}
+
+body{
+    background: rgb(0, 0, 19);
+}
+
+/*style navbar3*/
+
+.navbar3{
+    display: flex;
+    justify-content: space-between;
+    background: black;
+}
+
+.navbar3 h1{
+    color: rgba(4, 243, 131, 0.808);
+    padding: 15px;
+}
+
+.navbar3 h1 span{
+    color: white;
+}
+
+.navbar3 .case{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    width: 400px;
+}
+
+.navbar3 .case a{
+    text-decoration: none;
+    color: white;
+}
+
+.navbar3 .case .ac a{
+    color: rgba(4, 243, 131, 0.808);
+}
+
+.navbar3 .case a:hover{
+    color: rgba(4, 243, 131, 0.808);
+}
+
+/*style box1 */
+
+.boite1{
+    border: 0px solid;
+    border-radius: 10px;
+    background: rgba(4, 243, 131, 0.808);
+    width: 400px;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.boite1 div .titre-b{
+    font-family: verdana;
+    font-size: 25px;
+    text-align: center;
+}
+
+.boite1 div .titre-ba{
+    padding: 10px;
+}
+
+.boite1 div .titre-ba  span {
+    font-weight: 900;
+}
+
+.boite1 div .titre-ba p a{
+    text-decoration: none;
+    color: white;
+}
+
+/* style box2*/
+
+.boite2{
+    border: 0px solid;
+    border-radius: 10px;
+    background: rgba(4, 243, 131, 0.808);
+    width: 400px;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.boite2 .titre-a {
+    font-family: verdana;
+    font-size: 25px;
+    text-align: center;
+}
+
+.boite2 .titre-ab{
+    margin-top: 10px;
+}
+
+.boite2 div .titre-ab  span {
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.boite2 div .titre-ab  p{
+     font-weight: 500;
+}
+
+/* style section*/
+
+#coffre{
+    display: flex;
+    justify-content: space-around;
+}

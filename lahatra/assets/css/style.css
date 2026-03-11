@@ -1,0 +1,148 @@
+* {
+   margin: 0;
+   padding: 0;
+   transition: 1s;
+   font-family: 'Poppins';
+}
+
+/*mandoko ny fond an'ny vatany*/
+
+body {
+   background: rgb(0, 0, 19);
+}
+ 
+
+/*style navbar*/
+
+.navbar {
+   display: flex;
+   justify-content: space-between;
+   background: black;
+}
+
+.navbar .box .ac a {
+   color: rgba(4, 243, 131, 0.808);
+}
+
+.navbar h1 span {
+   color: white;
+}
+
+
+.navbar h1 {
+   color: white;
+   margin-left: 30px;
+   font-family: 'Open sans';
+   color: rgba(4, 243, 131, 0.808);
+   margin-top: 10px;
+}
+
+/*mahakasika ny style class="box"*/
+
+.navbar .box {
+   display: flex;
+   justify-content: space-around;
+   width: 400px;
+   height: 60px;
+   margin-top: 10px;
+}
+
+.box a {
+   color: rgb(239, 241, 236);
+   text-decoration: none;
+   font-size: 18px;
+}
+
+.navbar .box p {
+   margin-top: 10px;
+}
+
+/*mirehatra ny lien rehefa mandalo ny souris*/
+
+.box a:hover {
+   color: rgba(4, 243, 131, 0.808);
+}
+
+/*mahakasika ny style ny vatany*/
+.box1 .block-gauche {
+   width: 60%;
+}
+
+
+.box1 {
+   display: flex;
+   justify-content: space-between;
+   margin-top: 50px;
+}
+
+.box1 .block-droite {
+   width: 40%;
+   display: flex;
+   justify-content: center;
+   margin-left: 50px;
+}
+
+.box1 div img {
+   width: 300px;
+   border-radius: 50%;
+   margin-right: 10%;
+
+}
+
+.box1 h1 {
+   color: white;
+   text-align: center;
+   margin-left: 70px;
+   padding-top: 70px;
+   font-family: verdana;
+   font-size: 50px;
+}
+
+.box1 h1:hover {
+   color: rgba(4, 243, 131, 0.808);
+}
+
+div .p2 {
+   color: rgb(87, 109, 207);
+   margin-top: 20px;
+   text-align: center;
+   font-weight: 900;
+}
+
+div ol {
+   color: rgb(51, 51, 107);
+   margin-top: 50px;
+   margin-left: 70px;
+}
+
+div ol:hover {
+   color: white;
+}
+
+span:hover {
+   color: rgb(6, 151, 71);
+   transition: 1s;
+}
+
+.fils-box1{
+   display: flex;
+   justify-content: center;
+}
+
+/*mahakasika ny style ny tongony*/
+
+.box2 p {
+   color: white;
+   text-align: center;
+   margin-top: 11.1%;
+   background: black;
+   height: 50px;
+   padding-top: 20px;
+   font-size: 16px;
+   font-family: 'Arial Narrow Bold';
+}
+
+/*modification*/
+
+ 
+
